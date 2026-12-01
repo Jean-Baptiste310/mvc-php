@@ -1,19 +1,22 @@
 <?php
-$post= [
-'title' => 'Unfaux titre.',
-'french_creation_date' => '03/03/2022 12h14min42s',
-'content' =>"Le fauxcontenu demon billet.\nC'estfantastique!",
+
+$post = [
+    'title' => 'Un faux titre.',
+    'french_creation_date' => '03/03/2022 12h14min42s',
+    'content' => "Le faux contenu de mon billet.\nC'est fantastique!",
 ];
-$comments =[
-[
-'author' => 'Unpremier fauxauteur',
-'french_creation_date' => '03/03/2022 12h15min42s',
-'comment' => 'Unfauxcommentaire.\n Lepremier.',
-],
-[
-'author' => 'Unsecond fauxauteur',
-'french_creation_date' => '03/03/2022 12h16min42s',
-'comment' => 'Unfauxcommentaire.\n Lesecond.',
-],
+
+$comments = [
+    [
+        'author' => 'Un premier faux auteur',
+        'french_creation_date' => '03/03/2022 12h15min42s',
+        'comment' => "Un faux commentaire.\nLe premier.",
+    ],
+    [
+        'author' => 'Un second faux auteur',
+        'french_creation_date' => '03/03/2022 12h16min42s',
+        'comment' => "Un faux commentaire.\nLe second.",
+    ],
 ];
+
 require('templates/post.php');
