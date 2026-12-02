@@ -21,9 +21,23 @@
 
 <h2>Commentaires</h2>
 
-<?php
-foreach ($comments as $comment) {
-?>
+<form action="index.php?action=addComment&id=<?= urlencode($identifier) ?>" method="post">
+    <div>
+        <label for="author">Auteur</label><br/>
+        <input type="text" id="author" name="author"/>
+    </div>
+
+    <div>
+        <label for="comment">Commentaire</label><br/>
+        <textarea id="comment" name="comment"></textarea>
+    </div>
+
+    <div>
+        <input type="submit" value="Soumettre"/>
+    </div>
+</form>
+
+<?php foreach ($comments as $comment) { ?>
 
     <p>
         <strong><?= htmlspecialchars($comment['author']) ?></strong>
@@ -34,9 +48,7 @@ foreach ($comments as $comment) {
         <?= nl2br(htmlspecialchars($comment['comment'])) ?>
     </p>
 
-<?php
-}
-?>
+<?php } ?>
 
 <?php $content = ob_get_clean(); ?>
 
